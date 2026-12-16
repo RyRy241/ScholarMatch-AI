@@ -1,0 +1,16 @@
+config,class,support,precision,recall,f1
+Baseline,Eligible,16,1.0,1.0,1.0
+Baseline,Not Eligible,16,1.0,1.0,1.0
+Baseline,Needs More Information,8,1.0,1.0,1.0
+GPT basic,Eligible,48,0.907,0.812,0.857
+GPT basic,Not Eligible,48,0.923,1.0,0.96
+GPT basic,Needs More Information,24,0.68,0.708,0.694
+GPT structured,Eligible,48,0.836,0.958,0.893
+GPT structured,Not Eligible,48,0.887,0.979,0.931
+GPT structured,Needs More Information,24,0.917,0.458,0.611
+Gemini basic,Eligible,48,1.0,0.812,0.897
+Gemini basic,Not Eligible,48,1.0,1.0,1.0
+Gemini basic,Needs More Information,24,0.727,1.0,0.842
+Gemini structured,Eligible,48,1.0,0.812,0.897
+Gemini structured,Not Eligible,48,0.941,1.0,0.97
+Gemini structured,Needs More Information,24,0.7,0.875,0.778

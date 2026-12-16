@@ -1,0 +1,4 @@
+truth \ predicted,Eligible,Not Eligible,Needs More Information
+Eligible,39,1,8
+Not Eligible,0,48,0
+Needs More Information,4,3,17

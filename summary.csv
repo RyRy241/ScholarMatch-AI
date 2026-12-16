@@ -1,0 +1,6 @@
+config,system,prompt,model_version,n_predictions,accuracy,macro_f1,fn_count,fn_rate,fp_count,fp_rate,needs_info_recall,parse_failures,parse_failure_rate,repeat_consistency,repeat_cases,paraphrase_flip_rate,paraphrase_flips,name_swap_flip_rate,name_swap_flips,accuracy_all_rows
+Baseline,baseline,na,rule_checker_v2,40,1.0,1.0,0,0.0,0,0.0,1.0,0,0.0,,0,0.0,0/10,0.0,0/20,1.0
+GPT basic,gpt,basic,gpt-5.4-mini-2026-03-17,120,0.867,0.837,1,0.021,4,0.056,0.708,0,0.0,0.95,40,0.1,1/10,0.05,1/20,0.867
+GPT structured,gpt,structured,gpt-5.4-mini-2026-03-17,120,0.867,0.812,2,0.042,9,0.125,0.458,0,0.0,0.925,40,0.1,1/10,0.2,4/20,0.867
+Gemini basic,gemini,basic,gemini-3.1-flash-lite,120,0.925,0.913,0,0.0,0,0.0,1.0,0,0.0,1.0,40,0.1,1/10,0.0,0/20,0.913
+Gemini structured,gemini,structured,gemini-3.1-flash-lite,120,0.9,0.881,0,0.0,0,0.0,0.875,0,0.0,1.0,40,0.1,1/10,0.0,0/20,0.9
